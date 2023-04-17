@@ -36,3 +36,10 @@ As a developer, you can use Stripe API for the following purposes:
 * Checking a balance
 * ...
 
+### Balance
+
+Use this resource to check an amount of money available on your credit card.
+
+HTTP method: `GET`
+Endpoint: `{{baseUrl}}/v1/balance`
+

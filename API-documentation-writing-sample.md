@@ -1,0 +1,38 @@
+This is a technical writing portfolio.
+
+# Sample Stripe API documentation
+
+## Introduction
+
+* What's Stripe
+* Overview of Stripe's API
+* Stripe's API use cases
+
+## How to use Stripe API
+
+1. Open an account on stripe.com to get proper access rights.
+2. Connet the https://api.stripe.com base URL.
+
+## How to authenticate to Stripe API
+
+1. Navigate to ...
+2. Obtain your API key.
+
+Stripe API supports the following modes of authentication:
+
+* x
+* y
+* z
+
+## Stripe API's requests and responses
+
+* In requests, use...
+* In response, expect...
+
+## Functionality
+
+As a developer, you can use Stripe API for the following purposes:
+
+* Checking a balance
+* ...
+

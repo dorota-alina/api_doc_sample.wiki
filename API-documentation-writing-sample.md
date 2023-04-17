@@ -43,3 +43,30 @@ Use this resource to check an amount of money available on your credit card.
 * HTTP method: `GET`
 * Endpoint: `{{baseUrl}}/v1/balance`
 
+Responses return standard codes.
+
+Code `200: OK`
+
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "pln",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "pln",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
+
